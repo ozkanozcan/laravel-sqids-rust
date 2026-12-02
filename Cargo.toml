@@ -1,0 +1,34 @@
+[package]
+name = "laravel-sqids"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+authors = ["Özkan Özcan"]
+description = "OzSuite: Sqids for Laravel Rust: named connections, a container singleton, encode and decode helpers and route model binding by encoded id"
+repository = "https://github.com/ozkanozcan/laravel-sqids-rust"
+documentation = "https://docs.rs/laravel-sqids"
+readme = "README.md"
+keywords = ["laravel", "sqids", "ids", "hashids", "ozsuite"]
+categories = ["web-programming", "encoding"]
+include = ["src/**", "examples/**", "tests/**", "Cargo.toml", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[features]
+default = ["laravel"]
+# The Laravel Rust integration: config section, service provider, container helpers and route model binding.
+laravel = ["dep:laravel-rust"]
+
+[dependencies]
+laravel-rust = { version = "0.1", default-features = false, optional = true }
+sqids = "0.4"
+thiserror = "2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+
+[[example]]
+name = "plain"
+
+[[example]]
+name = "routes"
+required-features = ["laravel"]

@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
+[Semantic Versioning](https://semver.org/) (0.x releases may change the API between minor versions).
+
+## [0.1.0] - 2026-12-02
+
+First release. The Sqids counterpart of the PHP package `vinkla/laravel-hashids`.
+
+### Added
+
+- `SqidsManager` with named connections (alphabet, minimum length and blocklist per connection) and a default
+  connection, built on the official `sqids` crate. `Connection` has `encode`, `encode_one`, `decode` and `decode_one`.
+- `decode_one` accepts only ids that hold exactly one number and are canonical, so a record cannot be reached through
+  several spellings of its id.
+- `laravel` feature (default): `SqidsConfig` section (`SQIDS_CONNECTION`, `SQIDS_ALPHABET`, `SQIDS_MIN_LENGTH`),
+  `SqidsServiceProvider` (manager singleton, validated at boot), and the container helpers `encode`, `encode_id`,
+  `decode`, `decode_id`, `connection` and `manager`.
+- Route model binding by encoded id: implement `EncodedModel` for a model and take `Bound<Encoded<Post>>` in a
+  handler. `Encoded` implements the framework's `RouteModel`, so it shares the framework's lookup and `404` behaviour.
