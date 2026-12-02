@@ -1,6 +1,6 @@
 # laravel-sqids
 
-> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. See [all OzSuite packages](https://github.com/ozkanozcan/laravel-rust-packages).
+> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. A community package, not an official Laravel package. See [all OzSuite packages](https://github.com/ozkanozcan/laravel-rust-packages).
 
 [Sqids](https://sqids.org) for [Laravel Rust](https://laravel.com/rust): short, unique, URL-safe ids from numbers, with
 named connections, a container singleton, encode and decode helpers and route model binding by encoded id. It is the
