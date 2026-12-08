@@ -7,7 +7,7 @@ named connections, a container singleton, encode and decode helpers and route mo
 counterpart of the PHP package [`vinkla/laravel-hashids`](https://github.com/vinkla/laravel-hashids), built on the
 modern Sqids algorithm (the official [`sqids`](https://crates.io/crates/sqids) crate) instead of Hashids.
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x and 0.2.x) is in beta and its API may change before 1.0. All framework
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x to 0.3.x) is in beta and its API may change before 1.0. All framework
 > code in this crate lives in the `integration` module behind the `laravel` feature, so a framework change only
 > touches that layer. The core does not depend on the framework.
 
